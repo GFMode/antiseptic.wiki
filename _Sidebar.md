@@ -1,2 +1,2 @@
-- Infrastructure
-  - Server flows
+- [Infrastructure](https://github.com/GFMode/antiseptic/wiki/Infrastructure)
+  - [Server flows](https://github.com/GFMode/antiseptic/wiki/Server-flows)
